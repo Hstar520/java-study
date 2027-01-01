@@ -1,2 +1,2 @@
 # java-git-study
-##初创来一个java学习用的仓库
+##初创了一个java和git学习用的仓库
